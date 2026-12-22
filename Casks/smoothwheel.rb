@@ -1,6 +1,6 @@
 cask "smoothwheel" do
-  version "0.4.0"
-  sha256 "db9ab18099e8fe0b80047e9ea4c9f84205138f4cc0b82883ad86b356f5ed6cb3"
+  version "0.5.0"
+  sha256 "89a6778afeadf818d0ec3a340f814ac3a69f386fc299ef779a73fada6d46b4f9"
 
   url "https://github.com/AntonMazur/SmoothWheel/releases/download/v#{version}/SmoothWheel.zip"
   name "SmoothWheel"
@@ -14,7 +14,7 @@ cask "smoothwheel" do
 
   caveats <<~EOS
     SmoothWheel requires Accessibility access in System Settings.
-    Open the app and turn on Enable smoothing after each launch.
+    After setup, smoothing starts automatically in the menu bar.
 
     This release is ad-hoc signed and not notarized. macOS may require
     explicit approval in System Settings > Privacy & Security before opening.

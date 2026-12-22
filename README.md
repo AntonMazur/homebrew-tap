@@ -12,7 +12,7 @@ brew install --cask antonmazur/tap/smoothwheel
 
 The current release requires **Apple Silicon and macOS 13 or later**. Homebrew itself has its own [supported macOS versions](https://docs.brew.sh/Installation#macos-requirements).
 
-Open **SmoothWheel** from Applications, grant **Accessibility** permission, and turn on **Enable smoothing**. Smoothing starts disabled on every launch.
+Open **SmoothWheel** from Applications, grant **Accessibility** permission, and turn on **Enable smoothing**. After setup, smoothing starts automatically. Choose **Launch at Login** in the menu bar to start SmoothWheel when you sign in.
 
 The current build is **ad-hoc signed and not notarized**. macOS may require explicit approval before first launch. Read the [installation guide](https://github.com/AntonMazur/SmoothWheel/blob/main/docs/INSTALL.md) for first launch, existing manual installations, and troubleshooting.
 
@@ -27,7 +27,7 @@ brew update
 brew upgrade --cask antonmazur/tap/smoothwheel
 ```
 
-Open the app again and enable smoothing. If Accessibility access stops working after an update, remove the old SmoothWheel entry in System Settings and add the installed app again.
+Open the app again. If Accessibility access stops working after an update, remove the old SmoothWheel entry in System Settings and add the installed app again.
 
 ## Uninstall
 
