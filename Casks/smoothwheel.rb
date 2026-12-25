@@ -5,7 +5,7 @@ cask "smoothwheel" do
   url "https://github.com/AntonMazur/SmoothWheel/releases/download/v#{version}/SmoothWheel.zip"
   name "SmoothWheel"
   desc "Smooth scrolling for third-party mouse wheels"
-  homepage "https://smoothwheel.vercel.app/"
+  homepage "https://smoothwheel.app/"
 
   depends_on arch: :arm64
   depends_on macos: ">= :ventura"
