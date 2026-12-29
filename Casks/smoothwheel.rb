@@ -1,6 +1,6 @@
 cask "smoothwheel" do
-  version "0.5.1"
-  sha256 "225cd7b3a2ad21db4a6090f0a64d819b89faca469bbc602957670111359f7abe"
+  version "0.5.2"
+  sha256 "70eddb164cc87736ba4f29b15508b41e29f14817e1ca24898b44cbecc4028463"
 
   url "https://github.com/AntonMazur/SmoothWheel/releases/download/v#{version}/SmoothWheel.zip"
   name "SmoothWheel"
