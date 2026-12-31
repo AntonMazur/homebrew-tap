@@ -44,3 +44,9 @@ Uninstalling leaves local preferences intact. Remove its Accessibility entry in 
 For each release, update `version` and `sha256` in `Casks/smoothwheel.rb` to match the published GitHub release ZIP. Always use a versioned URL and the checksum of the actual uploaded asset. Do not replace the ZIP at an existing version or disable quarantine in the cask.
 
 Validate changes with `brew style Casks/smoothwheel.rb`, `brew info --cask antonmazur/tap/smoothwheel`, and `brew fetch --cask antonmazur/tap/smoothwheel`. Test a new install and an upgrade before claiming compatibility. Report app problems in [SmoothWheel's issues](https://github.com/AntonMazur/SmoothWheel/issues).
+
+## Release checks
+
+Start a task branch from current develop. Open a draft PR into develop. Require independent QA and Reviewer PASS before push and again after current validate succeeds. Resolve all threads and hand off to the owner for merge. Never auto-merge or bypass protection. Synchronize missing main commits through a separate ci/sync-main PR with a merge commit. Promote only this repository's current develop to main through a separate reviewed PR with the same checks. Apply the same rules for a revert.
+
+The cask follows the published macOS vX.Y.Z and its ZIP digest. The app owns build numbers and release notes. Major changes reset minor and patch, compatible features reset patch, fixes increment patch. Never invent a tap version or publish the app from this repository. Run `python3 -B .github/test_release_policy.py` and, with authenticated gh, `python3 -B .github/release_policy.py` before the existing Homebrew checks.
